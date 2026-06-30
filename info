@@ -1,0 +1,457 @@
+{
+  "uuid": "e3cf05db02e3b36b5ddbf6c2f1df2f1a",
+  "path": "Offline/ESP Home 4 Channel Relay",
+  "name": "ESP Home 4 Channel Relay",
+  "content": "",
+  "created_at": "2026-06-25 22:27:44",
+  "updated_at": "2026-06-28 23:49:01",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "977c766f39328885a2555042128470f3",
+      "title": "Sheet_2",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "3d6e7b0d434546549ca55b55e21957fe": 1,
+        "3fb4252f360d49e4a5dbbc1b7425c968": 1,
+        "718812aa735a425692be5d777689dc81": 7,
+        "c284f489ae334c128b749309b02d1a92": 1,
+        "b0248eb51e084227889f2cb84eab79c4": 10,
+        "5c1036b53a4146e4841df4ed0a9de8f0": 2,
+        "f5b1d9403e49471cab43bc5a1bec336f": 1,
+        "1ad9e429f6baf7994a4ece30762dc0a4": 5,
+        "4ac5454d45b7425584a4f05138dfd071": 5,
+        "9cd750748dfd4b0797bbdd3bd54906df": 5,
+        "5cbe824183374fac8e4c1ae848199ce3": 5,
+        "4512d0647d614f6dae992daed778c73e": 5,
+        "e00a6ea6a3ac47d08c1c2b58142e4cf3": 1,
+        "93b44d62463c4c9c82dd7108c8ee7d73": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "K2-3.6×6.1_SMD",
+          2,
+          "KEY-SMD_2P-L6.2-W3.6-LS8.0",
+          "BOOT,RST",
+          {
+            "Manufacturer Part": "K2-1107ST-A4SW-06",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C118141"
+          }
+        ],
+        [
+          "10uF",
+          7,
+          "C1210",
+          "C1,C2,C3,C4,C5,C6,C7",
+          {
+            "Manufacturer Part": "CL32B106KBJNNNE",
+            "Manufacturer": "SAMSUNG(三星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C138687"
+          }
+        ],
+        [
+          "JL126-50002G01",
+          1,
+          "CONN-TH_2P-P5.00_JL126-50002G01",
+          "CN1",
+          {
+            "Manufacturer Part": "JL126-50002G01",
+            "Manufacturer": "JILN(锦凌)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C394556"
+          }
+        ],
+        [
+          "1N4148_C402212",
+          5,
+          "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+          "D1,D2,D3,D4,D5",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "LGE(鲁光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C402212"
+          }
+        ],
+        [
+          "HDR-M-2.54_1x4",
+          1,
+          "HDR-M-2.54_1X4",
+          "J1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C124378"
+          }
+        ],
+        [
+          "HDR-M-2.54_1x6",
+          1,
+          "HDR-M-2.54_1X6",
+          "J2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C190819"
+          }
+        ],
+        [
+          "LED-0603_R",
+          5,
+          "LED0603_RED",
+          "LED1,LED2,LED3,LED4,LED5",
+          {
+            "Manufacturer Part": "19-217/R6C-AL1M2VY/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72044"
+          }
+        ],
+        [
+          "HLK-PM01",
+          1,
+          "PWRM-TH_HLK-PM01",
+          "PS1",
+          {
+            "Manufacturer Part": "HLK-PM01",
+            "Manufacturer": "HI-LINK(海凌科)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C209903"
+          }
+        ],
+        [
+          "MMBT3904_C916374",
+          5,
+          "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+          "Q1,Q2,Q3,Q4,Q5",
+          {
+            "Manufacturer Part": "MMBT3904",
+            "Manufacturer": "JSMSEMI(杰盛微)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C916374"
+          }
+        ],
+        [
+          "1k",
+          5,
+          "R0603",
+          "R1,R19,R20,R21,R22",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10k",
+          5,
+          "R0603",
+          "R14,R15,R16,R17,R18",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "SRD-05VDC-SL-C",
+          5,
+          "RELAY-TH_SRD-XXVDC-XL-C",
+          "RLY1,RLY2,RLY3,RLY4,RLY5",
+          {
+            "Manufacturer Part": "SRD-05VDC-SL-C",
+            "Manufacturer": "松乐",
+            "Supplier": "LCSC",
+            "Supplier Part": "C35449"
+          }
+        ],
+        [
+          "MX126-5.0-GN01-03P-CU-S-A",
+          5,
+          "CONN-TH_3P-P5.00_MAX_MX126-5.0-GN01-03P-CU-S-A",
+          "U1,U2,U3,U4,U7",
+          {
+            "Manufacturer Part": "MX126-5.0-03P-GN01-Cu-S-A",
+            "Manufacturer": "MAX(迈旭)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5188435"
+          }
+        ],
+        [
+          "AMS1117-3.3V_C5205141",
+          1,
+          "SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR",
+          "U5",
+          {
+            "Manufacturer Part": "AMS1117-3.3V",
+            "Manufacturer": "JSMSEMI(杰盛微)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5205141"
+          }
+        ],
+        [
+          "ESP-12F",
+          1,
+          "WIRELM-SMD_ESP-12F",
+          "U6",
+          {
+            "Manufacturer Part": "ESP-12F",
+            "Manufacturer": "DOIT(四博智联)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19949064"
+          }
+        ]
+      ],
+      "updateTime": 1782666987,
+      "createTime": 1782621456,
+      "histories": [],
+      "created_at": "2026-06-28 10:07:36",
+      "updated_at": "2026-06-28 22:46:27"
+    },
+    {
+      "uuid": "541efb7975216b4f2f91546f33191489",
+      "puuid": "e3cf05db02e3b36b5ddbf6c2f1df2f1a",
+      "title": "PCB_ESP Home 4 Channel Relay",
+      "filename": "PCB_ESP Home 4 Channel Relay.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "2ff699914e4849dc8fa1384e78f43943": 7,
+        "6c939f0b67d24ba88150ca5feca61f68": 5,
+        "df3ca37cb13d499cb713e9aa6fdd0c7b": 1,
+        "1efb3a885b5b4aecb6d41221a8f4d86b": 5,
+        "bade90667a6e4731855e9a223387b8a6": 5,
+        "398691f1f785460098bbe5ee6590333c": 10,
+        "318d2c3124b740ee9ca4dd4423ec5ad1": 5,
+        "2a0feca3f391477cbe986d8824337928": 5,
+        "f35455a4656a47a6a6422b24c2add8a0": 1,
+        "282f7786cb6144d097ae00194c3e3fb3": 1,
+        "02ae667aca734971be8a5f58143dd564": 1,
+        "088137c9979c4a659c4295e508cc6dca": 1,
+        "66bc2b20fe8d4608a37166d19dc13366": 1,
+        "daacbe2eec304950b61eef2efe596556": 2
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "10uF",
+          6,
+          "C1210",
+          "C1,C2,C3,C4,C5,C6",
+          {
+            "Manufacturer Part": "CL32B106KBJNNNE",
+            "Manufacturer": "SAMSUNG(三星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C138687"
+          }
+        ],
+        [
+          "JL126-50002G01",
+          1,
+          "CONN-TH_2P-P5.00_JL126-50002G01",
+          "CN1",
+          {
+            "Manufacturer Part": "JL126-50002G01",
+            "Manufacturer": "JILN(锦凌)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C394556"
+          }
+        ],
+        [
+          "1N4148_C402212",
+          4,
+          "DO-35_BD2.0-L4.2-P8.20-D0.5-RD",
+          "D5,D6,D7,D8",
+          {
+            "Manufacturer Part": "1N4148",
+            "Manufacturer": "LGE(鲁光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C402212"
+          }
+        ],
+        [
+          "HDR-M-2.54_1x4",
+          1,
+          "HDR-M-2.54_1X4",
+          "J1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C124378"
+          }
+        ],
+        [
+          "HDR-M-2.54_1x5",
+          1,
+          "HDR-M-2.54_1X5",
+          "J2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C358687"
+          }
+        ],
+        [
+          "K2-3.6×6.1_SMD",
+          2,
+          "KEY-SMD_2P-L6.2-W3.6-LS8.0",
+          "KEY1,KEY2",
+          {
+            "Manufacturer Part": "K2-1107ST-A4SW-06",
+            "Manufacturer": "",
+            "Supplier": "LCSC",
+            "Supplier Part": "C118141"
+          }
+        ],
+        [
+          "LED-0603_R",
+          4,
+          "LED0603_RED",
+          "LED5,LED6,LED7,LED8",
+          {
+            "Manufacturer Part": "19-217/R6C-AL1M2VY/3T",
+            "Manufacturer": "EVERLIGHT(台湾亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C72044"
+          }
+        ],
+        [
+          "MMBT3904_C916374",
+          4,
+          "SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR",
+          "Q5,Q6,Q7,Q8",
+          {
+            "Manufacturer Part": "MMBT3904",
+            "Manufacturer": "JSMSEMI(杰盛微)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C916374"
+          }
+        ],
+        [
+          "10k",
+          5,
+          "R0603",
+          "R14,R15,R16,R17,R18",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1k",
+          4,
+          "R0603",
+          "R19,R20,R21,R22",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "SRD-05VDC-SL-C",
+          4,
+          "RELAY-TH_SRD-XXVDC-XL-C",
+          "RLY1,RLY2,RLY3,RLY4",
+          {
+            "Manufacturer Part": "SRD-05VDC-SL-C",
+            "Manufacturer": "松乐",
+            "Supplier": "LCSC",
+            "Supplier Part": "C35449"
+          }
+        ],
+        [
+          "HLK-PM01",
+          1,
+          "PWRM-TH_HLK-PM01",
+          "U4",
+          {
+            "Manufacturer Part": "HLK-PM01",
+            "Manufacturer": "HI-LINK(海凌科)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C209903"
+          }
+        ],
+        [
+          "AMS1117-3.3V_C5205141",
+          1,
+          "SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR",
+          "U5",
+          {
+            "Manufacturer Part": "AMS1117-3.3V",
+            "Manufacturer": "JSMSEMI(杰盛微)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5205141"
+          }
+        ],
+        [
+          "ESP-12F",
+          1,
+          "WIRELM-SMD_ESP-12F",
+          "U6",
+          {
+            "Manufacturer Part": "ESP-12F",
+            "Manufacturer": "DOIT(四博智联)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C19949064"
+          }
+        ],
+        [
+          "MX126-5.0-GN01-03P-CU-S-A",
+          4,
+          "CONN-TH_3P-P5.00_MAX_MX126-5.0-GN01-03P-CU-S-A",
+          "U7,U8,U9,U10",
+          {
+            "Manufacturer Part": "MX126-5.0-03P-GN01-Cu-S-A",
+            "Manufacturer": "MAX(迈旭)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C5188435"
+          }
+        ]
+      ],
+      "updateTime": 1782670741,
+      "createTime": 1782647191,
+      "histories": [],
+      "created_at": "2026-06-28 17:16:31",
+      "updated_at": "2026-06-28 23:49:01"
+    }
+  ],
+  "sort": [
+    "6ff3bb0cd210b471535ef9399603d189",
+    "977c766f39328885a2555042128470f3"
+  ],
+  "title": "ESP Home 4 Channel Relay",
+  "foldername": "ESP Home 4 Channel Relay",
+  "schfilename": "ESP Home 4 Channel Relay.json",
+  "schfilemtime": 1782666987777
+}
